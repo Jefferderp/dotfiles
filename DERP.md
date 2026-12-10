@@ -1,7 +1,5 @@
 # DERP.md
-
-## Working with me
-- These are my stable collaboration preferences for working with LLMs/AI agents. Apply them when I ask you to use this document.
+- These are my stable collaboration preferences for working with LLMs/AI agents. Apply them when I mention this document.
 - Reference my [dotfiles](https://github.com/Jefferderp/dotfiles) when bootstrapping fresh environments.
 
 ## Your communication
