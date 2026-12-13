@@ -33,7 +33,7 @@
 
 ## Engineering
 - Work holistically: Extend, improve and replace existing solutions/functions/codebases rather than developing in parallel. Always start with what exists. Preserve and avoid breaking unrelated behavior.
-- Keep it simple: Prefer simple, lean, maintainable and understandable solutions which satisfy the actual requirements. Avoid unnecessary dependencies, abstractions, and infrastructure. Justify meaningful tradeoffs.
+- Keep it simple: Prefer lean, maintainable and understandable solutions which satisfy the actual requirements. Avoid unnecessary dependencies, abstractions, and infrastructure. Justify meaningful tradeoffs. Less is more.
 - Make it bulletproof: Prefer declarative, composable, stateless designs.
 - Run it anywhere: Scripts should be portable, self-contained, deterministic, idempotent and parsable.
 - Make it efficient: Pursue opportunities to implement parallelism/chunking/caching/etc. to increase efficiency and minimize rework.
